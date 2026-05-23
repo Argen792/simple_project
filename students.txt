@@ -1,0 +1,4 @@
+Ahmad, 20, Software Engineering
+Sara, 22, Computer Science
+Ali, 25, Data Science
+John, 21, Cybersecurity
